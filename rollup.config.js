@@ -27,7 +27,7 @@ export default {
 			copy({
 				targets: [{ 
 					src: 'node_modules/bootstrap/dist/**/*', 
-					dest: 'public/vendor/bootstrap' 
+					dest: 'static/vendor/bootstrap' 
 				},{
 					src: 'node_modules/jquery/dist/**/*',
 					dest: 'static/vendor/bootstrap'
@@ -83,7 +83,7 @@ export default {
 	},
 
 	server: {
-		input: config.server.input(),
+		input: config.server.input(),	
 		output: config.server.output(),
 		plugins: [
 			replace({
