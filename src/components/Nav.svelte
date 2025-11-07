@@ -63,10 +63,12 @@
 <nav>
 	<ul>
 		{#if $session.token}
-				<li><a rel=prefetch aria-current="{segment === 'logout' ? 'page' : undefined}" href="{logout}" on:click|preventDefault={() => logout()}>log out</a></li>
+			<li><a rel=prefetch aria-current="{segment === 'overview' ? 'page' : undefined}" href="overview">Overview</a></li>
+			<li><a rel=prefetch aria-current="{segment === 'logout' ? 'page' : undefined}" href="{logout}" 
+				on:click|preventDefault={() => logout()}>Log out</a></li>
 		{:else}
-			<li><a rel=prefetch aria-current="{segment === 'login' ? 'page' : undefined}" href="login">log in</a></li>
-			<li><a rel=prefetch aria-current="{segment === 'register' ? 'page' : undefined}" href="register">register</a></li>
+			<li><a rel=prefetch aria-current="{segment === 'login' ? 'page' : undefined}" href="login">Log in</a></li>
+			<li><a rel=prefetch aria-current="{segment === 'register' ? 'page' : undefined}" href="register">Register</a></li>
 		{/if}
 	</ul>
 </nav>
